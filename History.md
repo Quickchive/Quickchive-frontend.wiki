@@ -20,7 +20,8 @@ FE 1, BE 1, PM 1
 - 테스트를 통해 Quickchive v1.0 안정성 검토 후 [[SWYG](https://www.swygbro.com/)](https://www.swygbro.com/)의 지원을 받아 클라이언트를 상용 서버에 배포하였습니다.
 - 현재 netlify로 클라이언트 테스트 서버를 이동하였습니다.
 
-## 개발 / 협업 방식
+
+## 개발 / 협업 방식
 
 - **git flow** 방식으로 브랜치를 관리했습니다.
     1. develop 브랜치에서 feature 브랜치로 분기해 기능 개발 후 병합합니다.
